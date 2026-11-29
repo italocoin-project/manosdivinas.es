@@ -61,6 +61,52 @@ a:focus-visible{outline:2px solid var(--sand);outline-offset:4px}
   .experience-photo{aspect-ratio:3/4}
 }
 
+
+/* Full-photo presentation: preserve the complete original frame, never crop or stretch */
+.hero-media{
+  min-height:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  overflow:hidden;
+  background:#183c32;
+}
+.hero-media img{
+  position:static;
+  inset:auto;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:760px;
+  object-fit:contain;
+  object-position:center;
+}
+.experience-photo{
+  height:auto;
+  min-height:0;
+  aspect-ratio:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:#f0ece3;
+}
+.experience-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:760px;
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:760px){
+  .hero-media{height:auto;min-height:0;padding:0}
+  .hero-media img{width:100%;height:auto;max-height:none;object-fit:contain}
+  .experience-photo{height:auto;max-height:none;aspect-ratio:auto}
+  .experience-photo img{width:100%;height:auto;max-height:none;object-fit:contain}
+}
+
 </style>
 </head>
 <body>
