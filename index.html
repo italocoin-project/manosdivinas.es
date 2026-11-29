@@ -19,15 +19,57 @@ header{height:82px;background:var(--cream);display:flex;align-items:center;justi
 .contact{padding:105px 0;text-align:center}.contact h2{font:500 clamp(38px,4.5vw,56px) 'Playfair Display',serif;color:var(--forest);margin:18px 0}.contact p{font-size:14px;line-height:1.9;color:var(--muted)}.contact .btn{background:var(--forest);color:white}.contact-note{font-size:11px!important;color:#899189!important;margin-top:20px}
 footer{background:#0d241e;color:#d8e0d9;padding:34px 0;font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot strong{font:20px 'Playfair Display',serif;letter-spacing:2px}
 @media(max-width:760px){header{height:72px}.navlinks{display:none}.navcta{font-size:10px}.hero{grid-template-columns:1fr}.hero-copy{padding:78px 28px 68px}.hero-media{min-height:490px}.intro,.services,.experience,.contact{padding:76px 0}.cards{grid-template-columns:1fr}.experience-grid{grid-template-columns:1fr;gap:35px}.experience-photo{height:440px}.foot{flex-direction:column;text-align:center}.promise{padding:75px 22px}}
+
+/* Responsive refinements */
+img{display:block;max-width:100%}
+a:focus-visible{outline:2px solid var(--sand);outline-offset:4px}
+.hero-media img,.experience-photo img{image-rendering:auto}
+.hero-media img{object-position:center 38%}
+.experience-photo img{object-position:center 42%}
+@media(max-width:760px){
+  .wrap{width:min(100% - 36px,560px)}
+  header.wrap{width:100%;height:auto;min-height:72px;padding:14px 18px 10px;display:flex;flex-wrap:wrap;gap:12px}
+  .brand{font-size:21px;line-height:1.05}
+  .brand small{font-size:8px;letter-spacing:3px}
+  .navcta{font-size:9px;white-space:nowrap;padding:8px 0}
+  .navlinks{display:flex;order:3;width:100%;gap:22px;overflow-x:auto;white-space:nowrap;padding:10px 0 5px;font-size:11px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .navlinks::-webkit-scrollbar{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:64px 24px 54px}
+  .hero h1{font-size:clamp(48px,12vw,68px);margin:18px 0}
+  .hero-copy p{font-size:14px;line-height:1.8}
+  .hero-media{min-height:0;height:clamp(360px,105vw,520px)}
+  .intro,.services,.experience,.contact{padding:68px 0}
+  .intro h2,.section-heading,.experience-copy h2{font-size:clamp(34px,9vw,46px)}
+  .cards{grid-template-columns:1fr;gap:14px;margin-top:32px}
+  .card{padding:28px 24px}
+  .experience-grid{grid-template-columns:1fr;gap:30px}
+  .experience-photo{height:auto;aspect-ratio:4/5;max-height:560px}
+  .experience-copy p{font-size:14px}
+  .promise{padding:68px 22px}
+  .contact h2{font-size:clamp(36px,9vw,48px)}
+  .foot{gap:12px}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 32px)}
+  header.wrap{padding-left:16px;padding-right:16px}
+  .navcta{font-size:8px;letter-spacing:.6px}
+  .hero-copy{padding:56px 20px 46px}
+  .hero-media{height:390px}
+  .eyebrow{letter-spacing:2px;font-size:9px}
+  .btn{width:100%;padding:15px 16px}
+  .experience-photo{aspect-ratio:3/4}
+}
+
 </style>
 </head>
 <body>
 <header class="wrap"><a class="brand" href="#">MANOS DIVINAS<small>MASAJES · BIENESTAR · CALMA</small></a><nav class="navlinks"><a href="#filosofia">Filosofía</a><a href="#masajes">Masajes</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></nav><a class="navcta" href="#contacto">RESERVAR / CONSULTAR ↗</a></header>
 <main>
-<section class="hero"><div class="hero-copy"><div class="eyebrow">Un espacio para ti</div><h1>Vuelve a<br>sentir la calma.</h1><p>Deja fuera las prisas. Regálate un momento de bienestar, cuidado y desconexión con una experiencia de masaje pensada para que vuelvas a conectar contigo.</p><a class="btn" href="#masajes">Descubre los masajes <span>↗</span></a></div><div class="hero-media"><img src="assets/manos-divinas-1.webp" alt="Sesión de masaje al aire libre"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div></section>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">Un espacio para ti</div><h1>Vuelve a<br>sentir la calma.</h1><p>Deja fuera las prisas. Regálate un momento de bienestar, cuidado y desconexión con una experiencia de masaje pensada para que vuelvas a conectar contigo.</p><a class="btn" href="#masajes">Descubre los masajes <span>↗</span></a></div><div class="hero-media"><img src="assets/manos-divinas-1.webp" alt="Sesión de masaje al aire libre" width="720" height="1265" fetchpriority="high" decoding="async"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div></section>
 <section class="intro" id="filosofia"><div class="wrap intro-inner"><div class="eyebrow" style="color:#9a8058">La filosofía MANOS DIVINAS</div><h2>Un pequeño paréntesis. Una gran sensación.</h2><p>Creemos que el bienestar empieza cuando te permites parar. En MANOS DIVINAS cada detalle invita a respirar, soltar el ritmo diario y dedicarte tiempo. Un trato cercano, un ambiente cuidado y una experiencia centrada en ti.</p></div></section>
 <section class="services" id="masajes"><div class="wrap"><div class="center"><div class="eyebrow" style="color:#9a8058">Nuestras experiencias</div><h2 class="section-heading">Encuentra tu momento.</h2><p class="body-copy">Una pausa para descansar, cuidarte y recuperar tu equilibrio.</p></div><div class="cards"><article class="card"><span class="num">01 / RELAJACIÓN</span><h3>Masaje relajante</h3><p>Movimientos suaves y un ambiente tranquilo para desconectar, aliviar la sensación de tensión cotidiana y disfrutar de una pausa.</p><a href="#contacto">Consultar sesión ↗</a></article><article class="card"><span class="num">02 / CUIDADO CORPORAL</span><h3>Masaje corporal</h3><p>Una experiencia de cuidado adaptada a tus preferencias, con atención al confort y a las sensaciones que buscas.</p><a href="#contacto">Consultar sesión ↗</a></article><article class="card"><span class="num">03 / PERSONALIZADO</span><h3>Tu experiencia</h3><p>Cuéntanos qué tipo de momento te gustaría vivir y consulta las opciones disponibles para ti.</p><a href="#contacto">Hablemos ↗</a></article></div></div></section>
-<section class="experience" id="experiencia"><div class="wrap experience-grid"><div class="experience-photo"><img src="assets/manos-divinas-2.webp" alt="Experiencia de masaje en un entorno junto al mar"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div><div class="experience-copy"><div class="eyebrow" style="color:#9a8058">El valor de cuidarte</div><h2>Tu cuerpo merece atención. Tu mente, una pausa.</h2><p>Queremos que te sientas cómodo desde el primer contacto. Por eso damos importancia a la escucha, al ambiente y a adaptar cada experiencia a tus preferencias.</p><p>Estamos en España. Escríbenos para conocer la ubicación, consultar disponibilidad y recibir información sobre las sesiones.</p><a class="btn" href="#contacto">Contactar ahora ↗</a></div></div></section>
+<section class="experience" id="experiencia"><div class="wrap experience-grid"><div class="experience-photo"><img src="assets/manos-divinas-2.webp" alt="Experiencia de masaje en un entorno junto al mar" width="720" height="1276" loading="lazy" decoding="async"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div><div class="experience-copy"><div class="eyebrow" style="color:#9a8058">El valor de cuidarte</div><h2>Tu cuerpo merece atención. Tu mente, una pausa.</h2><p>Queremos que te sientas cómodo desde el primer contacto. Por eso damos importancia a la escucha, al ambiente y a adaptar cada experiencia a tus preferencias.</p><p>Estamos en España. Escríbenos para conocer la ubicación, consultar disponibilidad y recibir información sobre las sesiones.</p><a class="btn" href="#contacto">Contactar ahora ↗</a></div></div></section>
 <section class="promise"><blockquote>“Dedicarte tiempo también es una forma de quererte.”</blockquote><span>MANOS DIVINAS · BIENESTAR</span></section>
 <section class="contact" id="contacto"><div class="wrap"><div class="eyebrow" style="color:#9a8058">Estamos aquí para ayudarte</div><h2>¿Te reservas un momento?</h2><p>Consulta disponibilidad, ubicación y detalles de las experiencias.<br>Estaremos encantados de atenderte.</p><p class="contact-note">El teléfono, WhatsApp y correo se añadirán cuando nos facilites el contacto que quieres publicar.</p></div></section>
 </main>
