@@ -1,123 +1,216 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#183c32">
-<meta name="description" content="MANOS DIVINAS — masajes y experiencias de bienestar en España. Regálate una pausa para reconectar contigo.">
-<title>MANOS DIVINAS | Masajes & Bienestar</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--forest:#183c32;--deep:#102b24;--sage:#879889;--sand:#d8c5a2;--cream:#f7f4ed;--ink:#24342d;--muted:#69756d;--white:#fffdf8}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-header{height:82px;background:var(--cream);display:flex;align-items:center;justify-content:space-between}.brand{font:600 24px 'Playfair Display',serif;letter-spacing:2px;color:var(--forest)}.brand small{display:block;text-align:center;font:9px 'DM Sans';letter-spacing:4px;margin-top:3px}.navlinks{display:flex;gap:30px;font-size:12px;letter-spacing:.5px}.navlinks a:hover{color:#9a8058}.navcta{font-size:11px;letter-spacing:1px;border-bottom:1px solid var(--forest);padding:9px 0}
-.hero{background:var(--forest);color:var(--white);display:grid;grid-template-columns:1fr .9fr;min-height:660px}.hero-copy{padding:105px 7vw 95px max(35px,calc((100vw - 1160px)/2));align-self:center}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#cdb991}.hero h1{font:500 clamp(54px,6.3vw,82px)/1.02 'Playfair Display',serif;margin:23px 0}.hero-copy p{font-size:15px;line-height:1.9;color:#dce4dc;max-width:470px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;margin-top:26px;padding:16px 23px;background:var(--sand);color:var(--deep);font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;transition:.2s}.btn:hover{background:#eee3cf;transform:translateY(-2px)}.hero-media{position:relative;min-height:660px;background:#a89c83}.hero-media img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 42%}.photo-credit{position:absolute;right:14px;bottom:12px;color:#fff;font-size:9px;text-shadow:0 1px 5px #000}
-.intro{padding:105px 0;text-align:center}.intro-inner{max-width:750px;margin:auto}.intro h2,.section-heading{font:500 clamp(36px,4vw,52px)/1.13 'Playfair Display',serif;color:var(--forest);margin:18px 0}.intro p,.body-copy{font-size:14px;line-height:2;color:var(--muted)}
-.services{background:var(--white);padding:100px 0}.center{text-align:center}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}.card{border:1px solid #e8e2d7;padding:34px 30px;background:#fff}.card .num{font:15px 'Playfair Display',serif;color:#a38b64}.card h3{font:500 26px 'Playfair Display',serif;color:var(--forest);margin:22px 0 12px}.card p{font-size:13px;line-height:1.9;color:var(--muted)}.card a{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:var(--forest);border-bottom:1px solid var(--sand);padding-bottom:6px}
-.experience{padding:105px 0}.experience-grid{display:grid;grid-template-columns:.92fr 1fr;gap:75px;align-items:center}.experience-photo{height:540px;position:relative;background:#b9ad96}.experience-photo img{width:100%;height:100%;object-fit:cover;object-position:center}.experience-copy h2{font:500 clamp(38px,4vw,52px)/1.12 'Playfair Display',serif;color:var(--forest);margin:17px 0}.experience-copy p{font-size:14px;line-height:2;color:var(--muted)}
-.promise{background:var(--deep);color:var(--white);padding:90px 20px;text-align:center}.promise blockquote{font:500 clamp(28px,4vw,44px)/1.25 'Playfair Display',serif;max-width:800px;margin:0 auto 22px}.promise span{font-size:10px;letter-spacing:3px;color:var(--sand)}
-.contact{padding:105px 0;text-align:center}.contact h2{font:500 clamp(38px,4.5vw,56px) 'Playfair Display',serif;color:var(--forest);margin:18px 0}.contact p{font-size:14px;line-height:1.9;color:var(--muted)}.contact .btn{background:var(--forest);color:white}.contact-note{font-size:11px!important;color:#899189!important;margin-top:20px}
-footer{background:#0d241e;color:#d8e0d9;padding:34px 0;font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot strong{font:20px 'Playfair Display',serif;letter-spacing:2px}
-@media(max-width:760px){header{height:72px}.navlinks{display:none}.navcta{font-size:10px}.hero{grid-template-columns:1fr}.hero-copy{padding:78px 28px 68px}.hero-media{min-height:490px}.intro,.services,.experience,.contact{padding:76px 0}.cards{grid-template-columns:1fr}.experience-grid{grid-template-columns:1fr;gap:35px}.experience-photo{height:440px}.foot{flex-direction:column;text-align:center}.promise{padding:75px 22px}}
-
-/* Responsive refinements */
-img{display:block;max-width:100%}
-a:focus-visible{outline:2px solid var(--sand);outline-offset:4px}
-.hero-media img,.experience-photo img{image-rendering:auto}
-.hero-media img{object-position:center 38%}
-.experience-photo img{object-position:center 42%}
-@media(max-width:760px){
-  .wrap{width:min(100% - 36px,560px)}
-  header.wrap{width:100%;height:auto;min-height:72px;padding:14px 18px 10px;display:flex;flex-wrap:wrap;gap:12px}
-  .brand{font-size:21px;line-height:1.05}
-  .brand small{font-size:8px;letter-spacing:3px}
-  .navcta{font-size:9px;white-space:nowrap;padding:8px 0}
-  .navlinks{display:flex;order:3;width:100%;gap:22px;overflow-x:auto;white-space:nowrap;padding:10px 0 5px;font-size:11px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .navlinks::-webkit-scrollbar{display:none}
-  .hero{grid-template-columns:1fr;min-height:0}
-  .hero-copy{padding:64px 24px 54px}
-  .hero h1{font-size:clamp(48px,12vw,68px);margin:18px 0}
-  .hero-copy p{font-size:14px;line-height:1.8}
-  .hero-media{min-height:0;height:clamp(360px,105vw,520px)}
-  .intro,.services,.experience,.contact{padding:68px 0}
-  .intro h2,.section-heading,.experience-copy h2{font-size:clamp(34px,9vw,46px)}
-  .cards{grid-template-columns:1fr;gap:14px;margin-top:32px}
-  .card{padding:28px 24px}
-  .experience-grid{grid-template-columns:1fr;gap:30px}
-  .experience-photo{height:auto;aspect-ratio:4/5;max-height:560px}
-  .experience-copy p{font-size:14px}
-  .promise{padding:68px 22px}
-  .contact h2{font-size:clamp(36px,9vw,48px)}
-  .foot{gap:12px}
-}
-@media(max-width:420px){
-  .wrap{width:calc(100% - 32px)}
-  header.wrap{padding-left:16px;padding-right:16px}
-  .navcta{font-size:8px;letter-spacing:.6px}
-  .hero-copy{padding:56px 20px 46px}
-  .hero-media{height:390px}
-  .eyebrow{letter-spacing:2px;font-size:9px}
-  .btn{width:100%;padding:15px 16px}
-  .experience-photo{aspect-ratio:3/4}
-}
-
-
-/* Full-photo presentation: preserve the complete original frame, never crop or stretch */
-.hero-media{
-  min-height:0;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:0;
-  overflow:hidden;
-  background:#183c32;
-}
-.hero-media img{
-  position:static;
-  inset:auto;
-  display:block;
-  width:100%;
-  height:auto;
-  max-height:760px;
-  object-fit:contain;
-  object-position:center;
-}
-.experience-photo{
-  height:auto;
-  min-height:0;
-  aspect-ratio:auto;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
-  background:#f0ece3;
-}
-.experience-photo img{
-  display:block;
-  width:100%;
-  height:auto;
-  max-height:760px;
-  object-fit:contain;
-  object-position:center;
-}
-@media(max-width:760px){
-  .hero-media{height:auto;min-height:0;padding:0}
-  .hero-media img{width:100%;height:auto;max-height:none;object-fit:contain}
-  .experience-photo{height:auto;max-height:none;aspect-ratio:auto}
-  .experience-photo img{width:100%;height:auto;max-height:none;object-fit:contain}
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="MANOS DIVINAS. Masajes y bienestar en un ambiente cuidado. Descubre nuestras experiencias y encuentra tu momento de calma.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MANOS DIVINAS | Masajes y bienestar">
+  <meta property="og:description" content="Un espacio para parar, respirar y dedicarte tiempo.">
+  <meta property="og:image" content="https://manosdivinas.es/assets/manos-divinas-1.webp">
+  <title>MANOS DIVINAS | Masajes y bienestar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#183c32;--deep:#102820;--sage:#a9b5a7;--sand:#d8c5a2;--cream:#f7f5ef;--paper:#fffefa;--ink:#24342d;--muted:#69756d;--line:#e7e2d8}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .eyebrow{font-size:10px;font-weight:700;letter-spacing:2.8px;text-transform:uppercase;color:#a78e65}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(24,60,50,.08)}
+    .header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{font:600 23px/1 "Playfair Display",serif;letter-spacing:2px;color:var(--forest);white-space:nowrap}
+    .brand small{display:block;margin-top:7px;text-align:center;font:700 8px "DM Sans",sans-serif;letter-spacing:3.1px}
+    .nav{display:flex;align-items:center;gap:28px;font-size:12px;color:#46564d}
+    .nav a:hover,.nav a:focus-visible{color:#9a8058}
+    .header-link{font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;border-bottom:1px solid var(--forest);padding:10px 0;white-space:nowrap}
+    .hero{background:var(--forest);color:#fffefa;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1fr .88fr;min-height:610px;align-items:center}
+    .hero-copy{padding:90px 7vw 90px max(24px,calc((100vw - 1160px)/2))}
+    .hero .eyebrow{color:var(--sand)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:500 clamp(54px,6.3vw,82px)/1.02 "Playfair Display",serif;letter-spacing:-1.6px;margin:22px 0}
+    .hero-copy p{max-width:480px;color:#dce5dc;font-size:15px;line-height:1.9;margin-bottom:28px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 23px;background:var(--sand);color:var(--deep);font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;transition:transform .2s,background .2s}
+    .button:hover{transform:translateY(-2px);background:#eee3cf}
+    .hero-visual{height:100%;min-height:610px;display:flex;align-items:center;justify-content:center;padding:34px;background:#203f35}
+    .hero-visual img{width:100%;height:auto;max-height:550px;object-fit:contain;object-position:center}
+    .photo-credit{font-size:9px;color:#b9c5ba;text-align:center;margin-top:10px}
+    .hero-visual-inner{width:100%;max-width:470px}
+    .intro{padding:105px 0;text-align:center}
+    .intro-inner{max-width:760px;margin:auto}
+    h2{font:500 clamp(36px,4.2vw,54px)/1.12 "Playfair Display",serif;color:var(--forest);letter-spacing:-.6px}
+    .intro h2{margin:18px 0}
+    .intro p,.section-lead{font-size:14px;line-height:2;color:var(--muted)}
+    .services{padding:96px 0;background:var(--paper)}
+    .section-head{text-align:center;max-width:680px;margin:0 auto}
+    .section-head h2{margin:16px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+    .card{padding:34px 30px 32px;border:1px solid var(--line);background:#fff;min-height:260px;transition:transform .2s,border-color .2s}
+    .card:hover{transform:translateY(-4px);border-color:#cdbb9a}
+    .card-number{font:500 15px "Playfair Display",serif;color:#a38b64}
+    .card h3{font:500 27px "Playfair Display",serif;color:var(--forest);margin:23px 0 12px}
+    .card p{font-size:13px;line-height:1.9;color:var(--muted);margin-bottom:20px}
+    .card a{font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:var(--forest);border-bottom:1px solid var(--sand);padding-bottom:6px}
+    .experience{padding:105px 0}
+    .experience-grid{display:grid;grid-template-columns:.92fr 1fr;gap:76px;align-items:center}
+    .experience-visual{padding:22px;background:#eeeae0}
+    .experience-visual img{width:100%;height:auto;object-fit:contain}
+    .experience-copy h2{margin:17px 0 20px}
+    .experience-copy p{font-size:14px;line-height:2;color:var(--muted)}
+    .experience-copy .button{margin-top:12px;background:var(--forest);color:white}
+    .promise{background:var(--deep);color:#fffefa;padding:86px 24px;text-align:center}
+    .promise blockquote{font:500 clamp(28px,4vw,45px)/1.25 "Playfair Display",serif;max-width:820px;margin:0 auto 22px}
+    .promise span{font-size:10px;letter-spacing:3px;color:var(--sand)}
+    .contact{padding:100px 0;text-align:center}
+    .contact-inner{max-width:700px;margin:auto}
+    .contact h2{margin:17px 0}
+    .contact p{font-size:14px;line-height:1.9;color:var(--muted)}
+    .contact-placeholder{display:inline-block;margin-top:12px;padding:13px 18px;border:1px solid var(--line);font-size:11px;color:#788279}
+    footer{background:#0b211b;color:#d8e0d9;padding:34px 0;font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .footer-brand{font:20px "Playfair Display",serif;letter-spacing:2px}
+    .footer-muted{color:#aab8ad}
+    a:focus-visible{outline:2px solid #b69b6b;outline-offset:4px}
+    @media(max-width:800px){
+      .wrap{width:min(100% - 36px,620px)}
+      .header-inner{min-height:0;padding:14px 0 10px;flex-wrap:wrap;gap:12px}
+      .brand{font-size:21px}
+      .nav{order:3;width:100%;gap:22px;overflow-x:auto;white-space:nowrap;padding:9px 0 4px;scrollbar-width:none}
+      .nav::-webkit-scrollbar{display:none}
+      .header-link{font-size:9px}
+      .hero-grid{grid-template-columns:1fr;min-height:0}
+      .hero-copy{padding:66px 24px 52px}
+      h1{font-size:clamp(48px,11vw,68px)}
+      .hero-visual{min-height:0;padding:22px 18px 26px}
+      .hero-visual img{max-height:none;width:min(100%,520px);margin:auto}
+      .intro,.services,.experience,.contact{padding:72px 0}
+      .cards{grid-template-columns:1fr;gap:13px;margin-top:32px}
+      .card{min-height:0;padding:28px 25px}
+      .experience-grid{grid-template-columns:1fr;gap:34px}
+      .experience-visual{padding:14px}
+      .footer-inner{flex-direction:column;text-align:center;gap:10px}
+    }
+    @media(max-width:420px){
+      .wrap{width:calc(100% - 32px)}
+      .header-link{font-size:8px;letter-spacing:.7px}
+      .hero-copy{padding:56px 20px 44px}
+      .hero-copy p{font-size:14px}
+      .button{width:100%}
+      .eyebrow{font-size:9px;letter-spacing:2px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-<header class="wrap"><a class="brand" href="#">MANOS DIVINAS<small>MASAJES · BIENESTAR · CALMA</small></a><nav class="navlinks"><a href="#filosofia">Filosofía</a><a href="#masajes">Masajes</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></nav><a class="navcta" href="#contacto">RESERVAR / CONSULTAR ↗</a></header>
-<main>
-<section class="hero"><div class="hero-copy"><div class="eyebrow">Un espacio para ti</div><h1>Vuelve a<br>sentir la calma.</h1><p>Deja fuera las prisas. Regálate un momento de bienestar, cuidado y desconexión con una experiencia de masaje pensada para que vuelvas a conectar contigo.</p><a class="btn" href="#masajes">Descubre los masajes <span>↗</span></a></div><div class="hero-media"><img src="assets/manos-divinas-1.webp" alt="Sesión de masaje al aire libre" width="720" height="1265" fetchpriority="high" decoding="async"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div></section>
-<section class="intro" id="filosofia"><div class="wrap intro-inner"><div class="eyebrow" style="color:#9a8058">La filosofía MANOS DIVINAS</div><h2>Un pequeño paréntesis. Una gran sensación.</h2><p>Creemos que el bienestar empieza cuando te permites parar. En MANOS DIVINAS cada detalle invita a respirar, soltar el ritmo diario y dedicarte tiempo. Un trato cercano, un ambiente cuidado y una experiencia centrada en ti.</p></div></section>
-<section class="services" id="masajes"><div class="wrap"><div class="center"><div class="eyebrow" style="color:#9a8058">Nuestras experiencias</div><h2 class="section-heading">Encuentra tu momento.</h2><p class="body-copy">Una pausa para descansar, cuidarte y recuperar tu equilibrio.</p></div><div class="cards"><article class="card"><span class="num">01 / RELAJACIÓN</span><h3>Masaje relajante</h3><p>Movimientos suaves y un ambiente tranquilo para desconectar, aliviar la sensación de tensión cotidiana y disfrutar de una pausa.</p><a href="#contacto">Consultar sesión ↗</a></article><article class="card"><span class="num">02 / CUIDADO CORPORAL</span><h3>Masaje corporal</h3><p>Una experiencia de cuidado adaptada a tus preferencias, con atención al confort y a las sensaciones que buscas.</p><a href="#contacto">Consultar sesión ↗</a></article><article class="card"><span class="num">03 / PERSONALIZADO</span><h3>Tu experiencia</h3><p>Cuéntanos qué tipo de momento te gustaría vivir y consulta las opciones disponibles para ti.</p><a href="#contacto">Hablemos ↗</a></article></div></div></section>
-<section class="experience" id="experiencia"><div class="wrap experience-grid"><div class="experience-photo"><img src="assets/manos-divinas-2.webp" alt="Experiencia de masaje en un entorno junto al mar" width="720" height="1276" loading="lazy" decoding="async"><span class="photo-credit">Imagen: @ZENKITHERAPY</span></div><div class="experience-copy"><div class="eyebrow" style="color:#9a8058">El valor de cuidarte</div><h2>Tu cuerpo merece atención. Tu mente, una pausa.</h2><p>Queremos que te sientas cómodo desde el primer contacto. Por eso damos importancia a la escucha, al ambiente y a adaptar cada experiencia a tus preferencias.</p><p>Estamos en España. Escríbenos para conocer la ubicación, consultar disponibilidad y recibir información sobre las sesiones.</p><a class="btn" href="#contacto">Contactar ahora ↗</a></div></div></section>
-<section class="promise"><blockquote>“Dedicarte tiempo también es una forma de quererte.”</blockquote><span>MANOS DIVINAS · BIENESTAR</span></section>
-<section class="contact" id="contacto"><div class="wrap"><div class="eyebrow" style="color:#9a8058">Estamos aquí para ayudarte</div><h2>¿Te reservas un momento?</h2><p>Consulta disponibilidad, ubicación y detalles de las experiencias.<br>Estaremos encantados de atenderte.</p><p class="contact-note">El teléfono, WhatsApp y correo se añadirán cuando nos facilites el contacto que quieres publicar.</p></div></section>
-</main>
-<footer><div class="wrap foot"><strong>MANOS DIVINAS</strong><span>Masajes & bienestar · España</span><span>© 2026 MANOS DIVINAS</span></div></footer>
-</body></html>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="MANOS DIVINAS, inicio">MANOS DIVINAS<small>MASAJES · BIENESTAR · CALMA</small></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#filosofia">Filosofía</a><a href="#masajes">Masajes</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="header-link" href="#contacto">Reservar / consultar ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Un espacio para volver a ti</div>
+          <h1>Tu momento.<br>Tu calma.</h1>
+          <p>Deja fuera las prisas y regálate una pausa. Descubre una experiencia de masaje en un ambiente pensado para que puedas respirar, desconectar y dedicarte tiempo.</p>
+          <a class="button" href="#masajes">Descubre las experiencias <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-inner">
+            <img src="assets/manos-divinas-1.webp" alt="Imagen de ambiente de masaje y bienestar" width="260" height="457" fetchpriority="high" decoding="async">
+            <div class="photo-credit">Imagen: @ZENKITHERAPY</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="filosofia">
+      <div class="wrap intro-inner">
+        <div class="eyebrow">La filosofía MANOS DIVINAS</div>
+        <h2>Un pequeño paréntesis.<br>Una gran sensación.</h2>
+        <p>Creemos que el bienestar empieza cuando te permites parar. Cuidamos el ambiente, la atención y cada detalle para ofrecerte un momento agradable, cercano y centrado en ti.</p>
+      </div>
+    </section>
+
+    <section class="services" id="masajes">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Nuestras experiencias</div>
+          <h2>Encuentra tu momento.</h2>
+          <p class="section-lead">Cuéntanos qué necesitas y te ayudaremos a encontrar la experiencia que mejor encaje contigo.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-number">01 / RELAJACIÓN</span>
+            <h3>Masaje relajante</h3>
+            <p>Movimientos suaves y un ambiente tranquilo para desconectar del ritmo diario y disfrutar de una pausa para ti.</p>
+            <a href="#contacto">Consultar disponibilidad ↗</a>
+          </article>
+          <article class="card">
+            <span class="card-number">02 / CUIDADO CORPORAL</span>
+            <h3>Masaje corporal</h3>
+            <p>Una experiencia de cuidado adaptada a tus preferencias, con atención al confort y a las sensaciones que buscas.</p>
+            <a href="#contacto">Consultar disponibilidad ↗</a>
+          </article>
+          <article class="card">
+            <span class="card-number">03 / A TU MEDIDA</span>
+            <h3>Experiencia personalizada</h3>
+            <p>Háblanos de tus preferencias y consulta las opciones disponibles para preparar tu momento de bienestar.</p>
+            <a href="#contacto">Cuéntanos qué buscas ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experiencia">
+      <div class="wrap experience-grid">
+        <div class="experience-visual">
+          <img src="assets/manos-divinas-2.webp" alt="Imagen de una experiencia de masaje en un entorno natural" width="260" height="461" loading="lazy" decoding="async">
+          <div class="photo-credit" style="color:#68756c">Imagen: @ZENKITHERAPY</div>
+        </div>
+        <div class="experience-copy">
+          <div class="eyebrow">El valor de cuidarte</div>
+          <h2>Tu cuerpo merece atención. Tu mente, una pausa.</h2>
+          <p>Queremos que te sientas cómodo desde el primer contacto. Damos importancia a escucharte, conocer tus preferencias y ofrecerte una atención cercana.</p>
+          <p>Contacta con nosotros para consultar ubicación, disponibilidad y detalles de las sesiones.</p>
+          <a class="button" href="#contacto">Habla con nosotros <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <blockquote>“Dedicarte tiempo también es una forma de quererte.”</blockquote>
+      <span>MANOS DIVINAS · BIENESTAR</span>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap contact-inner">
+        <div class="eyebrow">Estamos aquí para ayudarte</div>
+        <h2>¿Te reservas un momento?</h2>
+        <p>Muy pronto podrás contactar directamente por teléfono, WhatsApp o correo electrónico. Mientras tanto, vuelve a esta página cuando tengas tus datos de contacto listos.</p>
+        <div class="contact-placeholder">Teléfono · WhatsApp · Email — próximamente</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <strong class="footer-brand">MANOS DIVINAS</strong>
+      <span class="footer-muted">Masajes & bienestar</span>
+      <span class="footer-muted">© 2026 MANOS DIVINAS</span>
+    </div>
+  </footer>
+</body>
+</html>
